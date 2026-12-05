@@ -1,5 +1,5 @@
 {
-  "app_hash": "d57b66f534daeb585b082a59cd307b9d",
+  "app_hash": "62c6ac072468f3012147dc83ff62b5dd",
   "files": [
     {
       "path": "shinylive/shinylive.js",
@@ -223,7 +223,7 @@
     },
     {
       "path": "shinylive/webr/packages/metadata.rds",
-      "bytes": 4816
+      "bytes": 4810
     },
     {
       "path": "shinylive/webr/packages/mice/mice_3.19.0.tgz",
@@ -395,7 +395,7 @@
     },
     {
       "path": "app.json",
-      "bytes": 4640543
+      "bytes": 4640921
     }
   ]
 }
