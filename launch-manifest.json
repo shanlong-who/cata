@@ -1,4 +1,5 @@
 {
+  "app_hash": "d57b66f534daeb585b082a59cd307b9d",
   "files": [
     {
       "path": "shinylive/shinylive.js",
@@ -117,10 +118,6 @@
       "bytes": 1130500
     },
     {
-      "path": "shinylive/webr/packages/DSIR/DSIR_0.10.0.tgz",
-      "bytes": 372077
-    },
-    {
       "path": "shinylive/webr/packages/DT/DT_0.34.0.tgz",
       "bytes": 1729331
     },
@@ -153,10 +150,6 @@
       "bytes": 2216828
     },
     {
-      "path": "shinylive/webr/packages/gridExtra/gridExtra_2.3.1.tgz",
-      "bytes": 504576
-    },
-    {
       "path": "shinylive/webr/packages/gtable/gtable_0.3.6.tgz",
       "bytes": 184798
     },
@@ -179,10 +172,6 @@
     {
       "path": "shinylive/webr/packages/httr/httr_1.4.9.tgz",
       "bytes": 293059
-    },
-    {
-      "path": "shinylive/webr/packages/httr2/httr2_1.3.0.tgz",
-      "bytes": 548313
     },
     {
       "path": "shinylive/webr/packages/isoband/isoband_0.3.0.tgz",
@@ -234,7 +223,7 @@
     },
     {
       "path": "shinylive/webr/packages/metadata.rds",
-      "bytes": 5365
+      "bytes": 4816
     },
     {
       "path": "shinylive/webr/packages/mice/mice_3.19.0.tgz",
@@ -249,10 +238,6 @@
       "bytes": 366476
     },
     {
-      "path": "shinylive/webr/packages/naniar/naniar_1.1.0.tgz",
-      "bytes": 2704793
-    },
-    {
       "path": "shinylive/webr/packages/nlme/nlme_3.1-171.tgz",
       "bytes": 1753155
     },
@@ -263,10 +248,6 @@
     {
       "path": "shinylive/webr/packages/nnet/nnet_7.3-21.tgz",
       "bytes": 66946
-    },
-    {
-      "path": "shinylive/webr/packages/norm/norm_1.0-11.1.tgz",
-      "bytes": 70261
     },
     {
       "path": "shinylive/webr/packages/numDeriv/numDeriv_2016.8-1.1.tgz",
@@ -295,10 +276,6 @@
     {
       "path": "shinylive/webr/packages/plotly/plotly_4.12.1.tgz",
       "bytes": 3678770
-    },
-    {
-      "path": "shinylive/webr/packages/plyr/plyr_1.8.9.tgz",
-      "bytes": 705053
     },
     {
       "path": "shinylive/webr/packages/purrr/purrr_1.2.2.tgz",
@@ -333,10 +310,6 @@
       "bytes": 16709
     },
     {
-      "path": "shinylive/webr/packages/repr/repr_1.1.7.tgz",
-      "bytes": 92956
-    },
-    {
       "path": "shinylive/webr/packages/rmarkdown/rmarkdown_2.32.tgz",
       "bytes": 2387326
     },
@@ -355,10 +328,6 @@
     {
       "path": "shinylive/webr/packages/shape/shape_1.4.6.1.tgz",
       "bytes": 722756
-    },
-    {
-      "path": "shinylive/webr/packages/skimr/skimr_2.2.2.tgz",
-      "bytes": 1355442
     },
     {
       "path": "shinylive/webr/packages/stringi/stringi_1.8.9.tgz",
@@ -401,10 +370,6 @@
       "bytes": 30044
     },
     {
-      "path": "shinylive/webr/packages/UpSetR/UpSetR_1.4.1.tgz",
-      "bytes": 4139152
-    },
-    {
       "path": "shinylive/webr/packages/utf8/utf8_1.2.6.tgz",
       "bytes": 120303
     },
@@ -413,16 +378,8 @@
       "bytes": 1433335
     },
     {
-      "path": "shinylive/webr/packages/viridis/viridis_0.6.5.tgz",
-      "bytes": 3013663
-    },
-    {
       "path": "shinylive/webr/packages/viridisLite/viridisLite_0.4.3.tgz",
       "bytes": 1295884
-    },
-    {
-      "path": "shinylive/webr/packages/visdat/visdat_0.6.1.tgz",
-      "bytes": 1197724
     },
     {
       "path": "shinylive/webr/packages/vroom/vroom_1.7.1.9000.tgz",
@@ -438,7 +395,7 @@
     },
     {
       "path": "app.json",
-      "bytes": 6281031
+      "bytes": 4640543
     }
   ]
 }
