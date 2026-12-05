@@ -1,5 +1,5 @@
 {
-  "app_hash": "62c6ac072468f3012147dc83ff62b5dd",
+  "app_hash": "283950c98e6428fe077cb36570057ff4",
   "files": [
     {
       "path": "shinylive/shinylive.js",
@@ -395,7 +395,7 @@
     },
     {
       "path": "app.json",
-      "bytes": 4640921
+      "bytes": 4641095
     }
   ]
 }
