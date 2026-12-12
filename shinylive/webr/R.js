@@ -72,6 +72,7 @@ loadFile('/usr/share/fonts','NotoSans-Bold.ttf','vfs/usr/share/fonts/NotoSans-Bo
 loadFile('/usr/share/fonts','NotoSans-BoldItalic.ttf','vfs/usr/share/fonts/NotoSans-BoldItalic.ttf');
 loadFile('/usr/share/fonts','NotoSans-Italic.ttf','vfs/usr/share/fonts/NotoSans-Italic.ttf');
 loadFile('/usr/share/fonts','NotoSans-Regular.ttf','vfs/usr/share/fonts/NotoSans-Regular.ttf');
+loadFile('/home/web_user/fonts','NotoSansSC-Regular.otf','vfs/usr/share/fonts/NotoSansSC-Regular.otf');
 loadFile('/usr/share/fonts','NotoSansMono-Bold.ttf','vfs/usr/share/fonts/NotoSansMono-Bold.ttf');
 loadFile('/usr/share/fonts','NotoSansMono-Regular.ttf','vfs/usr/share/fonts/NotoSansMono-Regular.ttf');
 loadFile('/usr/share/fonts','NotoSerif-Bold.ttf','vfs/usr/share/fonts/NotoSerif-Bold.ttf');

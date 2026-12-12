@@ -1,6 +1,10 @@
 {
-  "app_hash": "57818bac0cbf34ffe4f5024f501d2b38",
+  "app_hash": "69540754227875766889b579d9c71c12",
   "files": [
+    {
+      "path": "shinylive/webr/vfs/usr/share/fonts/NotoSansSC-Regular.otf",
+      "bytes": 8331336
+    },
     {
       "path": "shinylive/shinylive.js",
       "bytes": 1624121
@@ -39,7 +43,7 @@
     },
     {
       "path": "shinylive/webr/R.js",
-      "bytes": 785856
+      "bytes": 787802
     },
     {
       "path": "shinylive/webr/R.wasm",
@@ -395,7 +399,7 @@
     },
     {
       "path": "app.json",
-      "bytes": 4641272
+      "bytes": 4682256
     }
   ]
 }
