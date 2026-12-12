@@ -1,7 +1,7 @@
 {
   "package": "cataScience",
   "version": "3.0.0.9001",
-  "source_commit": "fc4cf38392618d78a3862e674211d876909e3977",
+  "source_commit": "b64c884ecac916f3fdd4e0178ec7b34ba658473b",
   "shinylive": "0.5.0",
   "assets": "0.10.16",
   "app": "./",

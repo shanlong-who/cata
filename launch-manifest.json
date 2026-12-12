@@ -1,5 +1,5 @@
 {
-  "app_hash": "69540754227875766889b579d9c71c12",
+  "app_hash": "d6116f34383e4bdcb8384e3131805769",
   "files": [
     {
       "path": "shinylive/webr/vfs/usr/share/fonts/NotoSansSC-Regular.otf",
@@ -399,7 +399,7 @@
     },
     {
       "path": "app.json",
-      "bytes": 4682256
+      "bytes": 4683392
     }
   ]
 }
